@@ -1,10 +1,10 @@
 Welcome to the RunFRun wiki!
 
-First City will be Seoul
+<b>First City - Seoul</b>
 
-Tech Features - done
-Art Assets - WIP
-Background - WIP
-Specials - Not Started
+<b>Tech Features - done</b>
+<b>Art Assets - WIP</b>
+<b>Background - WIP</b>
+<b>Specials - Not Started</b>
 
 ![](https://i.imgur.com/jDwxuDO.jpeg)
