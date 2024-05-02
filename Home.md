@@ -2,6 +2,10 @@ Welcome to the RunFRun wiki!
 
 <b>First City - Seoul</b>
 
+![](https://i.imgur.com/jDwxuDO.jpeg)
+
+UPDATE!
+
 <b>Tech Features - done</b>
 
 <b>Art Assets - WIP</b>
@@ -10,4 +14,3 @@ Welcome to the RunFRun wiki!
 
 <b>Specials - Not Started</b>
 
-![](https://i.imgur.com/jDwxuDO.jpeg)
